@@ -11,15 +11,18 @@
         }
     ],
     "require": {
-        "php": "~8.4.0 || ~8.5.0",
-        "magento/framework": "103.0.*"
+        "php": "~8.3.0||~8.4.0||~8.5.0",
+        "magento/framework": "103.0.*",
+        "magento/module-store": "101.1.*",
+        "magento/module-require-js": "100.4.*",
+        "magento/module-deploy": "100.4.*"
     },
     "require-dev": {
         "bamarni/composer-bin-plugin": "^1.8",
         "ergebnis/composer-normalize": "^2.42"
     },
     "replace": {
-        "magento/module-csp": "104.0.*"
+        "magento/module-csp": "100.4.*"
     },
     "repositories": [
         {
